@@ -39,7 +39,7 @@ Learn more at **[notiospiritus.org](https://notiospiritus.org)**.
 
 | Repository | Description |
 |---|---|
-| [morning-ledger](https://github.com/notio-spiritus/morning-ledger) | A one-page morning newspaper for your day, written by a Claude scheduled task from your email and calendars. |
+| **morning-ledger** | A one-page morning newspaper for your day, written by a Claude scheduled task from your email and calendars. *Coming soon.* |
 | [claude-skills-free](https://github.com/notio-spiritus/claude-skills-free) | Free, ready-to-use Claude skills. *Coming soon.* |
 
 ## Follow us
